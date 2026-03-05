@@ -1,0 +1,48 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background:#f1fbff;
+}
+.navbar-brand{
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+.nav-link{
+    text-transform: uppercase;
+}
+.carousel-item{
+    height: 100vh;
+}
+.carousel-caption{
+    padding-bottom: 13%;
+    width: 50%;
+    margin: auto;
+}
+.carousel-caption h5{
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.carousel-caption p{
+    line-height: 30px;
+    font-size: 19px;
+}
+.sectionpadding{
+    padding: 100px 0px;
+}
+.isize{
+    font-size: 40px;
+}
+@media screen and (max-width: 750px){
+.carousel-item{
+    height: 600px;
+}
+.carousel-item img{
+    height: 600px;
+}
+ .carousel-caption{
+    padding-bottom: 15%;
+    width: 80%;
+ } 
+ .carousel-caption{
+ font-size: 25px;
+ }  
+}
